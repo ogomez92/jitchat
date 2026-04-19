@@ -1,0 +1,15 @@
+{
+  "name": "jitchat",
+  "private": true,
+  "scripts": {
+    "api:dev": "pnpm --filter jitapi dev",
+    "api:build": "pnpm --filter jitapi build",
+    "api:test": "pnpm --filter jitapi test",
+    "ui:dev": "pnpm --filter jitchat-ui dev",
+    "ui:build": "pnpm --filter jitchat-ui build",
+    "ui:test": "pnpm --filter jitchat-ui test",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test"
+  },
+  "packageManager": "pnpm@10.33.0"
+}
